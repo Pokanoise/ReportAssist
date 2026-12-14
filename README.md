@@ -40,12 +40,6 @@ The user enters a document type and prompt, receives a structured prompt, choose
 - Compliance officers
 - Program managers
 
-## My role
-- Implemented the chain-of-thought generation step
-- Wrote two user guides
-- Built an author glossary for technical terms
-- Helped with UX and UI, with a focus on a simple guided interface
-
 ## Results
 - Workflow works across five document types
 - Auditable output
